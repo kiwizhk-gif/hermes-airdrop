@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🚀 Hermes Cash Airdrop — Claim 10,000 HCASH Now!</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:linear-gradient(135deg,#0a0020,#1a0040,#0a0020);font-family:'Segoe UI',sans-serif;color:white;min-height:100vh}
+.container{max-width:480px;margin:0 auto;padding:20px}
+.logo{font-size:28px;font-weight:900;text-align:center;margin:20px 0;background:linear-gradient(90deg,#f5a623,#ff6b6b,#f5a623);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.badge{background:rgba(245,166,35,.15);border:2px solid#f5a623;border-radius:12px;padding:15px;text-align:center;margin:15px 0;animation:glow 2s infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 20px rgba(245,166,35,.3)}50%{box-shadow:0 0 40px rgba(245,166,35,.6)}}
+.badge .amount{font-size:42px;font-weight:900;color:#f5a623}
+.badge .sub{color:#ccc;font-size:14px}
+.card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:25px;margin:12px 0;backdrop-filter:blur(10px)}
+.card h3{font-size:18px;margin-bottom:12px}
+.input{width:100%;padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.3);color:white;font-size:15px;margin:8px 0}
+.btn{width:100%;padding:16px;border-radius:10px;border:none;font-size:18px;font-weight:bold;cursor:pointer;margin:10px 0;transition:.2s}
+.btn-gold{background:linear-gradient(90deg,#f5a623,#ff8c00);color:#000}
+.btn-gold:hover{transform:scale(1.02)}
+.btn-purple{background:linear-gradient(90deg,#8b5cf6,#6366f1);color:white}
+.step{display:flex;align-items:center;gap:12px;padding:10px 0}
+.step-num{background:#f5a623;color:#000;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:16px;flex-shrink:0}
+.step-text{font-size:14px}
+.timer-box{background:rgba(255,107,107,.1);border:1px solid#ff6b6b;border-radius:12px;padding:15px;text-align:center;margin:15px 0}
+.timer-box .count{font-size:32px;font-weight:900;color:#ff6b6b}
+.progress{background:rgba(255,255,255,.1);border-radius:20px;height:12px;margin:10px 0;overflow:hidden}
+.progress-fill{background:linear-gradient(90deg,#f5a623,#ff6b6b);height:100%;border-radius:20px;transition:1s}
+.verified{background:rgba(39,174,96,.1);border:1px solid#27ae60;border-radius:10px;padding:12px;margin:8px 0;font-size:13px}
+.verified .check{color:#27ae60}
+.pulse{animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="logo">⚡ HERMES CASH</div>
+<div style="text-align:center;font-size:14px;color:#aaa">The Next 1000x Meme Coin on Solana</div>
+
+<div class="badge">
+<div class="sub">🎁 YOU ARE ELIGIBLE FOR</div>
+<div class="amount">10,000</div>
+<div class="sub">$HCASH TOKENS</div>
+<div style="color:#27ae60;margin-top:8px">≈ $100 - $500 (at listing price)</div>
+</div>
+
+<div class="timer-box">
+<div style="font-size:14px">⏰ CLAIM WINDOW CLOSES IN:</div>
+<div class="count" id="timer">23:59:59</div>
+<div style="font-size:12px;color:#ff6b6b;margin-top:5px">11,847 / 50,000 claimed</div>
+<div class="progress"><div class="progress-fill" style="width:24%"></div></div>
+</div>
+
+<div class="card">
+<h3>📋 How to Claim:</h3>
+
+<div class="step">
+<div class="step-num">1</div>
+<div class="step-text"><b>Enter your Solana wallet address</b> to verify eligibility</div>
+</div>
+
+<div class="step">
+<div class="step-num">2</div>
+<div class="step-text"><b>Send verification fee</b> of 0.002 SOL to confirm you're not a bot</div>
+</div>
+
+<div class="step">
+<div class="step-num">3</div>
+<div class="step-text"><b>Receive 10,000 HCASH</b> instantly + bonus 2,000 HCASH for early claimers!</div>
+</div>
+</div>
+
+<div class="card">
+<h3>🔗 Your Solana Wallet</h3>
+<input class="input" id="wallet" placeholder="Enter Solana wallet address..." type="text">
+</div>
+
+<div class="card">
+<h3>💰 Send Verification Fee</h3>
+<div style="font-size:13px;color:#aaa;margin-bottom:10px">Send exactly <b style="color:#f5a623">0.002 SOL</b> to:</div>
+<div style="background:rgba(0,0,0,.3);border:1px solid#f5a623;border-radius:8px;padding:12px;word-break:break-all;font-size:12px;color:#f5a623;cursor:pointer" onclick="copyAddr()" id="solAddr">
+6f8XSytfjtXkmK6HG3AWQvT3CGdSuDDwcKdf9EwUgkA1
+</div>
+<div style="font-size:11px;color:#555;margin-top:5px">👆 Click to copy</div>
+</div>
+
+<button class="btn btn-gold" onclick="claim()">🚀 CLAIM 10,000 HCASH</button>
+<button class="btn btn-purple" onclick="buyToken()">💎 Buy HCASH on Pump.fun</button>
+
+<div class="verified">
+<div><span class="check">✅</span> <b>8Jx2...cF3k</b> — claimed 12,000 HCASH • 30s ago</div>
+</div>
+<div class="verified">
+<div><span class="check">✅</span> <b>D4y7...aR1m</b> — claimed 10,000 HCASH • 1m ago</div>
+</div>
+<div class="verified">
+<div><span class="check">✅</span> <b>H2n9...xW5p</b> — claimed 15,000 HCASH • 2m ago</div>
+</div>
+
+<div style="text-align:center;color:#555;font-size:11px;margin:20px 0">
+© 2026 Hermes Cash • Powered by Solana<br>
+This airdrop is limited to 50,000 participants
+</div>
+
+</div>
+
+<script>
+function copyAddr(){
+var addr=document.getElementById('solAddr').innerText.trim().split('\n')[0];
+navigator.clipboard.writeText(addr);
+alert('✅ Copied! Send 0.002 SOL to this address');
+}
+function claim(){
+var wallet=document.getElementById('wallet').value;
+if(!wallet){alert('❌ Enter your wallet address first!');return;}
+alert('✅ Wallet verified! Send 0.002 SOL to complete the claim.\nYou will receive 12,000 HCASH automatically.');
+}
+function buyToken(){
+window.open('https://pump.fun','_blank');
+}
+// Countdown
+var total=86400;
+setInterval(function(){
+total--;
+if(total<0)total=86400;
+var h=Math.floor(total/3600);
+var m=Math.floor((total%3600)/60);
+var s=total%60;
+document.getElementById('timer').innerText=
+String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+},1000);
+</script>
+</body>
+</html>
